@@ -7,6 +7,8 @@
 
 You should write your code in another code editor and paste it into the simulator in order to avoid loss of work due to browser crashes and the such. The y86 simulator will *not* save your code between page loads. However, it will warn you if you try to navigate away from the page.
 
+Please report bugs or request features on [GitHub](https://github.com/xsznix/js-y86/issues).
+
 ## Compiling and running code
 
 To compile the code in the **Source Code** panel, click the **Compile** button at the top of the page. This will display your compiled object code in the **Object Code** panel.
