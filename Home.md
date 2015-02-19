@@ -7,7 +7,7 @@
 
 You should write your code in another code editor and paste it into the simulator in order to avoid loss of work due to browser crashes and the such. The y86 simulator will *not* save your code between page loads. However, it will warn you if you try to navigate away from the page.
 
-Please report bugs or request features on [GitHub](https://github.com/xsznix/js-y86/issues).
+Please report bugs or request features in [the issue tracker](https://github.com/xsznix/js-y86/issues).
 
 ## Compiling and running code
 
@@ -24,3 +24,7 @@ When using your code with other compilers/simulators or turning it in to be grad
 ## Stepping through and using registers
 
 When execution is paused, you can view the content of the registers, condition flags, and the program counter. Here, you may execute a single instruction and go back to the paused state by clicking the **Step** button, or you may click **Continue** to continue execution until you hit the next breakpoint or the machine halts.
+
+## Further reading
+
+For more information on how to get started with Y86, read the [original documentation](http://www.cs.unm.edu/~bradykey/lab4Y86Sim341.html).
