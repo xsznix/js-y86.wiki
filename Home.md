@@ -4,6 +4,7 @@
 * See registers and status after each instruction using **Step**
 * Set breakpoints
 * Syntax highlighting
+* See your errors as you type
 
 You should write your code in another code editor and paste it into the simulator in order to avoid loss of work due to browser crashes and the such. The y86 simulator will *not* save your code between page loads. However, it will warn you if you try to navigate away from the page.
 
