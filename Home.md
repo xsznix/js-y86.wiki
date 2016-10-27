@@ -10,9 +10,9 @@ You should write your code in another code editor and paste it into the simulato
 
 Please report bugs or request features in [the issue tracker](https://github.com/xsznix/js-y86/issues).
 
-## Compiling and running code
+## Assembling and running code
 
-To compile the code in the **Source Code** panel, click the **Compile** button at the top of the page. This will display your compiled object code in the **Object Code** panel.
+To assemble the code in the **Source Code** panel, click the **Assemble** button at the top of the page. This will display your assembled object code in the **Object Code** panel.
 
 To run your code after compilation, click **Start**. This will run the code until it hits a breakpoint, halts, or runs out of instructions.
 
